@@ -54,7 +54,7 @@ class GodDrinksCPP() {
     }
 
     // If I approach infinity
-    if(typeid(me) == typeid(Circle)) {
+    if(typeid(me) == typeid(Sequence)) {
         // Then you can be my
         // LIMITATIONS
         me.setLimit(you.toLimit());
